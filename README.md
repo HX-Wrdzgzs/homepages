@@ -1,34 +1,26 @@
-# HX-Wrdzgzs Personal Homepage
+# HX-Wrdzgzs · mizuki.top
 
-个人主页静态站，生产环境由 Cloudflare Pages 部署。
+个人网站，使用原生 HTML、CSS 与 JavaScript，托管在 Cloudflare Pages。
 
 ## 部署
 
-- Production branch: `main`
-- Build command: 留空
-- Build output directory: `/`
+- 生产分支：`main`
+- 构建命令：留空
+- 输出目录：`/`
 
-## 站点结构
+## 页面
 
-- `index.html`：首页，Microsoft / Fluent 风格的项目与个人入口
-- `projects.html`：项目列表、搜索、筛选与分页
-- `notices.html`：HongXing（江苏）服务公告与事件记录
-- `photos.html`：照片页
-- `journal.html`：旧照片地址跳转
-- `about.html`：关于
-- `home.css`：原有组件与项目页基础样式
-- `layout.css`：全站顶部导航与移动端抽屉
-- `fluent.css`：2026-09-27 视觉刷新与公告页面样式
-- `home.js`：移动端菜单、全站公告入口与滚动出现动画
-- `projects.js`：项目数据、搜索、筛选、分页和快速预览
-- `detail.css`：项目详情页
-- `_headers`：Cloudflare Pages 缓存重新验证策略
+- `index.html`：个人介绍、部分作品、相册预览、相关站点与友链
+- `projects.html`、`projects.js`：项目目录；支持搜索、分类、分页与快速了解
+- `projects/*.html`：项目详情与源代码入口
+- `photos.html`：相册
+- `journal.html`：旧照片页面的兼容跳转
+- `about.html`：个人介绍与兴趣
+- `notices.html`：服务公告及原始历史记录
+- `site-v2.css`、`site-v2.js`：统一站点界面、响应式导航及北京时间
+- `404.html`：找不到页面时的返回入口
 
-静态资源 URL 使用版本参数，避免 Cloudflare Pages 更新后浏览器继续使用旧版 CSS/JS。
-
-## 设计说明
-
-当前视觉以 Microsoft / Fluent 的信息层级、排版、留白和内容卡片方式为参考，但不复制 Microsoft 的商标、图片素材或页面源码。桌面端使用顶部导航，移动端保留抽屉菜单。项目页与既有详情页继续兼容原有数据和链接。
+原有样式和脚本保留在仓库中供历史版本兼容，新页面仅使用新版公共资源。修改静态资源时同步更新页面引用版本参数。
 
 ## 许可
 
